@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище Database1ModelContainer" CdmEntityContainer="Database1Entities3">
+    <EntitySetMapping Name="Amortizacia">
+      <EntityTypeMapping TypeName="Database1Model.Amortizacia">
+        <MappingFragment StoreEntitySet="Amortizacia">
+          <ScalarProperty Name="Proc_stavka" ColumnName="Proc_stavka" />
+          <ScalarProperty Name="Data_amort" ColumnName="Data_amort" />
+          <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+          <ScalarProperty Name="ID_Amort" ColumnName="ID_Amort" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Material_Cena">
+      <EntityTypeMapping TypeName="Database1Model.Material_Cena">
+        <MappingFragment StoreEntitySet="Material_Cena">
+          <ScalarProperty Name="Data_Vvoda" ColumnName="Data_Vvoda" />
+          <ScalarProperty Name="Cena" ColumnName="Cena" />
+          <ScalarProperty Name="Nazvanie" ColumnName="Nazvanie" />
+          <ScalarProperty Name="ID_MOL" ColumnName="ID_MOL" />
+          <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MOL">
+      <EntityTypeMapping TypeName="Database1Model.MOL">
+        <MappingFragment StoreEntitySet="MOL">
+          <ScalarProperty Name="Dolgnost" ColumnName="Dolgnost" />
+          <ScalarProperty Name="Otchestvo" ColumnName="Otchestvo" />
+          <ScalarProperty Name="Imya" ColumnName="Imya" />
+          <ScalarProperty Name="Familia" ColumnName="Familia" />
+          <ScalarProperty Name="ID_Otdela" ColumnName="ID_Otdela" />
+          <ScalarProperty Name="ID_MOL" ColumnName="ID_MOL" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Otdel">
+      <EntityTypeMapping TypeName="Database1Model.Otdel">
+        <MappingFragment StoreEntitySet="Otdel">
+          <ScalarProperty Name="Nazvanie_otdela" ColumnName="Nazvanie_otdela" />
+          <ScalarProperty Name="ID_Otdela" ColumnName="ID_Otdela" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Spisanie">
+      <EntityTypeMapping TypeName="Database1Model.Spisanie">
+        <MappingFragment StoreEntitySet="Spisanie">
+          <ScalarProperty Name="Nomer_akta" ColumnName="Nomer_akta" />
+          <ScalarProperty Name="Date_spisan" ColumnName="Date_spisan" />
+          <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+          <ScalarProperty Name="ID_Spisanie" ColumnName="ID_Spisanie" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetMaterialBaluesWithDepreciation" FunctionName="Хранилище Database1Model.GetMaterialBaluesWithDepreciation">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="Database1Model.GetMaterialBaluesWithDepreciation_Result">
+          <ScalarProperty Name="Nazvanie_Cennosti" ColumnName="Nazvanie_Cennosti" />
+          <ScalarProperty Name="Isnachal_Cena" ColumnName="Isnachal_Cena" />
+          <ScalarProperty Name="Data_Vvoda" ColumnName="Data_Vvoda" />
+          <ScalarProperty Name="Summ_Amort" ColumnName="Summ_Amort" />
+          <ScalarProperty Name="Tec_Stoimost" ColumnName="Tec_Stoimost" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+  </EntityContainerMapping>
+</Mapping>

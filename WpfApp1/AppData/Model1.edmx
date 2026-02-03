@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="Хранилище Database1Model" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="Amortizacia">
+          <Key>
+            <PropertyRef Name="ID_Amort" />
+          </Key>
+          <Property Name="ID_Amort" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_MC" Type="int" Nullable="false" />
+          <Property Name="Data_amort" Type="date" Nullable="false" />
+          <Property Name="Proc_stavka" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Material_Cena">
+          <Key>
+            <PropertyRef Name="ID_MC" />
+          </Key>
+          <Property Name="ID_MC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_MOL" Type="int" Nullable="false" />
+          <Property Name="Nazvanie" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="Cena" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+          <Property Name="Data_Vvoda" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="MOL">
+          <Key>
+            <PropertyRef Name="ID_MOL" />
+          </Key>
+          <Property Name="ID_MOL" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_Otdela" Type="int" Nullable="false" />
+          <Property Name="Familia" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Imya" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Otchestvo" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Dolgnost" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Otdel">
+          <Key>
+            <PropertyRef Name="ID_Otdela" />
+          </Key>
+          <Property Name="ID_Otdela" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nazvanie_otdela" Type="nvarchar" MaxLength="100" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Spisanie">
+          <Key>
+            <PropertyRef Name="ID_Spisanie" />
+          </Key>
+          <Property Name="ID_Spisanie" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_MC" Type="int" Nullable="false" />
+          <Property Name="Date_spisan" Type="date" Nullable="false" />
+          <Property Name="Nomer_akta" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_Amortizacia_Material_Cena1">
+          <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="1" />
+          <End Role="Amortizacia" Type="Self.Amortizacia" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Material_Cena">
+              <PropertyRef Name="ID_MC" />
+            </Principal>
+            <Dependent Role="Amortizacia">
+              <PropertyRef Name="ID_MC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Material_Cena_MOL">
+          <End Role="MOL" Type="Self.MOL" Multiplicity="1" />
+          <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="MOL">
+              <PropertyRef Name="ID_MOL" />
+            </Principal>
+            <Dependent Role="Material_Cena">
+              <PropertyRef Name="ID_MOL" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_MOL_Otdel1">
+          <End Role="Otdel" Type="Self.Otdel" Multiplicity="1" />
+          <End Role="MOL" Type="Self.MOL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Otdel">
+              <PropertyRef Name="ID_Otdela" />
+            </Principal>
+            <Dependent Role="MOL">
+              <PropertyRef Name="ID_Otdela" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Spisanie_Material_Cena">
+          <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="1" />
+          <End Role="Spisanie" Type="Self.Spisanie" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Material_Cena">
+              <PropertyRef Name="ID_MC" />
+            </Principal>
+            <Dependent Role="Spisanie">
+              <PropertyRef Name="ID_MC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="GetMaterialBaluesWithDepreciation" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="ID_MOL" Type="int" Mode="In" />
+        </Function>
+        <EntityContainer Name="Хранилище Database1ModelContainer">
+          <EntitySet Name="Amortizacia" EntityType="Self.Amortizacia" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Material_Cena" EntityType="Self.Material_Cena" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="MOL" EntityType="Self.MOL" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Otdel" EntityType="Self.Otdel" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Spisanie" EntityType="Self.Spisanie" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_Amortizacia_Material_Cena1" Association="Self.FK_Amortizacia_Material_Cena1">
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+            <End Role="Amortizacia" EntitySet="Amortizacia" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Material_Cena_MOL" Association="Self.FK_Material_Cena_MOL">
+            <End Role="MOL" EntitySet="MOL" />
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+          </AssociationSet>
+          <AssociationSet Name="FK_MOL_Otdel1" Association="Self.FK_MOL_Otdel1">
+            <End Role="Otdel" EntitySet="Otdel" />
+            <End Role="MOL" EntitySet="MOL" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Spisanie_Material_Cena" Association="Self.FK_Spisanie_Material_Cena">
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+            <End Role="Spisanie" EntitySet="Spisanie" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="Database1Model" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="Database1Entities3" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Amortizacia" EntityType="Database1Model.Amortizacia" />
+          <EntitySet Name="Material_Cena" EntityType="Database1Model.Material_Cena" />
+          <EntitySet Name="MOL" EntityType="Database1Model.MOL" />
+          <EntitySet Name="Otdel" EntityType="Database1Model.Otdel" />
+          <EntitySet Name="Spisanie" EntityType="Database1Model.Spisanie" />
+          <AssociationSet Name="FK_Amortizacia_Material_Cena1" Association="Database1Model.FK_Amortizacia_Material_Cena1">
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+            <End Role="Amortizacia" EntitySet="Amortizacia" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Material_Cena_MOL" Association="Database1Model.FK_Material_Cena_MOL">
+            <End Role="MOL" EntitySet="MOL" />
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Spisanie_Material_Cena" Association="Database1Model.FK_Spisanie_Material_Cena">
+            <End Role="Material_Cena" EntitySet="Material_Cena" />
+            <End Role="Spisanie" EntitySet="Spisanie" />
+          </AssociationSet>
+          <AssociationSet Name="FK_MOL_Otdel1" Association="Database1Model.FK_MOL_Otdel1">
+            <End Role="Otdel" EntitySet="Otdel" />
+            <End Role="MOL" EntitySet="MOL" />
+          </AssociationSet>
+          <FunctionImport Name="GetMaterialBaluesWithDepreciation" ReturnType="Collection(Database1Model.GetMaterialBaluesWithDepreciation_Result)">
+            <Parameter Name="ID_MOL" Mode="In" Type="Int32" />
+          </FunctionImport>
+        </EntityContainer>
+        <EntityType Name="Amortizacia">
+          <Key>
+            <PropertyRef Name="ID_Amort" />
+          </Key>
+          <Property Name="ID_Amort" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_MC" Type="Int32" Nullable="false" />
+          <Property Name="Data_amort" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Proc_stavka" Type="Decimal" Nullable="false" Precision="5" Scale="2" />
+          <NavigationProperty Name="Material_Cena" Relationship="Database1Model.FK_Amortizacia_Material_Cena1" FromRole="Amortizacia" ToRole="Material_Cena" />
+        </EntityType>
+        <EntityType Name="Material_Cena">
+          <Key>
+            <PropertyRef Name="ID_MC" />
+          </Key>
+          <Property Name="ID_MC" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_MOL" Type="Int32" Nullable="false" />
+          <Property Name="Nazvanie" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Cena" Type="Decimal" Nullable="false" Precision="10" Scale="2" />
+          <Property Name="Data_Vvoda" Type="DateTime" Nullable="false" Precision="0" />
+          <NavigationProperty Name="Amortizacia" Relationship="Database1Model.FK_Amortizacia_Material_Cena1" FromRole="Material_Cena" ToRole="Amortizacia" />
+          <NavigationProperty Name="MOL" Relationship="Database1Model.FK_Material_Cena_MOL" FromRole="Material_Cena" ToRole="MOL" />
+          <NavigationProperty Name="Spisanie" Relationship="Database1Model.FK_Spisanie_Material_Cena" FromRole="Material_Cena" ToRole="Spisanie" />
+        </EntityType>
+        <EntityType Name="MOL">
+          <Key>
+            <PropertyRef Name="ID_MOL" />
+          </Key>
+          <Property Name="ID_MOL" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_Otdela" Type="Int32" Nullable="false" />
+          <Property Name="Familia" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Imya" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Otchestvo" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Dolgnost" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Material_Cena" Relationship="Database1Model.FK_Material_Cena_MOL" FromRole="MOL" ToRole="Material_Cena" />
+          <NavigationProperty Name="Otdel" Relationship="Database1Model.FK_MOL_Otdel1" FromRole="MOL" ToRole="Otdel" />
+        </EntityType>
+        <EntityType Name="Otdel">
+          <Key>
+            <PropertyRef Name="ID_Otdela" />
+          </Key>
+          <Property Name="ID_Otdela" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nazvanie_otdela" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="MOL" Relationship="Database1Model.FK_MOL_Otdel1" FromRole="Otdel" ToRole="MOL" />
+        </EntityType>
+        <EntityType Name="Spisanie">
+          <Key>
+            <PropertyRef Name="ID_Spisanie" />
+          </Key>
+          <Property Name="ID_Spisanie" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_MC" Type="Int32" Nullable="false" />
+          <Property Name="Date_spisan" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Nomer_akta" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Material_Cena" Relationship="Database1Model.FK_Spisanie_Material_Cena" FromRole="Spisanie" ToRole="Material_Cena" />
+        </EntityType>
+        <Association Name="FK_Amortizacia_Material_Cena1">
+          <End Type="Database1Model.Material_Cena" Role="Material_Cena" Multiplicity="1" />
+          <End Type="Database1Model.Amortizacia" Role="Amortizacia" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Material_Cena">
+              <PropertyRef Name="ID_MC" />
+            </Principal>
+            <Dependent Role="Amortizacia">
+              <PropertyRef Name="ID_MC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Material_Cena_MOL">
+          <End Type="Database1Model.MOL" Role="MOL" Multiplicity="1" />
+          <End Type="Database1Model.Material_Cena" Role="Material_Cena" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="MOL">
+              <PropertyRef Name="ID_MOL" />
+            </Principal>
+            <Dependent Role="Material_Cena">
+              <PropertyRef Name="ID_MOL" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Spisanie_Material_Cena">
+          <End Type="Database1Model.Material_Cena" Role="Material_Cena" Multiplicity="1" />
+          <End Type="Database1Model.Spisanie" Role="Spisanie" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Material_Cena">
+              <PropertyRef Name="ID_MC" />
+            </Principal>
+            <Dependent Role="Spisanie">
+              <PropertyRef Name="ID_MC" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_MOL_Otdel1">
+          <End Type="Database1Model.Otdel" Role="Otdel" Multiplicity="1" />
+          <End Type="Database1Model.MOL" Role="MOL" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Otdel">
+              <PropertyRef Name="ID_Otdela" />
+            </Principal>
+            <Dependent Role="MOL">
+              <PropertyRef Name="ID_Otdela" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <ComplexType Name="GetMaterialBaluesWithDepreciation_Result">
+          <Property Type="String" Name="Nazvanie_Cennosti" Nullable="false" MaxLength="100" />
+          <Property Type="Decimal" Name="Isnachal_Cena" Nullable="false" Precision="10" Scale="2" />
+          <Property Type="DateTime" Name="Data_Vvoda" Nullable="false" />
+          <Property Type="Decimal" Name="Summ_Amort" Nullable="false" Precision="38" Scale="2" />
+          <Property Type="Decimal" Name="Tec_Stoimost" Nullable="true" Precision="38" Scale="6" />
+        </ComplexType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Хранилище Database1ModelContainer" CdmEntityContainer="Database1Entities3">
+          <EntitySetMapping Name="Amortizacia">
+            <EntityTypeMapping TypeName="Database1Model.Amortizacia">
+              <MappingFragment StoreEntitySet="Amortizacia">
+                <ScalarProperty Name="Proc_stavka" ColumnName="Proc_stavka" />
+                <ScalarProperty Name="Data_amort" ColumnName="Data_amort" />
+                <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+                <ScalarProperty Name="ID_Amort" ColumnName="ID_Amort" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Material_Cena">
+            <EntityTypeMapping TypeName="Database1Model.Material_Cena">
+              <MappingFragment StoreEntitySet="Material_Cena">
+                <ScalarProperty Name="Data_Vvoda" ColumnName="Data_Vvoda" />
+                <ScalarProperty Name="Cena" ColumnName="Cena" />
+                <ScalarProperty Name="Nazvanie" ColumnName="Nazvanie" />
+                <ScalarProperty Name="ID_MOL" ColumnName="ID_MOL" />
+                <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="MOL">
+            <EntityTypeMapping TypeName="Database1Model.MOL">
+              <MappingFragment StoreEntitySet="MOL">
+                <ScalarProperty Name="Dolgnost" ColumnName="Dolgnost" />
+                <ScalarProperty Name="Otchestvo" ColumnName="Otchestvo" />
+                <ScalarProperty Name="Imya" ColumnName="Imya" />
+                <ScalarProperty Name="Familia" ColumnName="Familia" />
+                <ScalarProperty Name="ID_Otdela" ColumnName="ID_Otdela" />
+                <ScalarProperty Name="ID_MOL" ColumnName="ID_MOL" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Otdel">
+            <EntityTypeMapping TypeName="Database1Model.Otdel">
+              <MappingFragment StoreEntitySet="Otdel">
+                <ScalarProperty Name="Nazvanie_otdela" ColumnName="Nazvanie_otdela" />
+                <ScalarProperty Name="ID_Otdela" ColumnName="ID_Otdela" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Spisanie">
+            <EntityTypeMapping TypeName="Database1Model.Spisanie">
+              <MappingFragment StoreEntitySet="Spisanie">
+                <ScalarProperty Name="Nomer_akta" ColumnName="Nomer_akta" />
+                <ScalarProperty Name="Date_spisan" ColumnName="Date_spisan" />
+                <ScalarProperty Name="ID_MC" ColumnName="ID_MC" />
+                <ScalarProperty Name="ID_Spisanie" ColumnName="ID_Spisanie" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetMaterialBaluesWithDepreciation" FunctionName="Хранилище Database1Model.GetMaterialBaluesWithDepreciation">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="Database1Model.GetMaterialBaluesWithDepreciation_Result">
+                <ScalarProperty Name="Nazvanie_Cennosti" ColumnName="Nazvanie_Cennosti" />
+                <ScalarProperty Name="Isnachal_Cena" ColumnName="Isnachal_Cena" />
+                <ScalarProperty Name="Data_Vvoda" ColumnName="Data_Vvoda" />
+                <ScalarProperty Name="Summ_Amort" ColumnName="Summ_Amort" />
+                <ScalarProperty Name="Tec_Stoimost" ColumnName="Tec_Stoimost" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Нет" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

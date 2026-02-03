@@ -1,0 +1,547 @@
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\student\Desktop\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\matve\Desktop\0.19\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\k1210\Desktop\0.25\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.30\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.baml
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.g.cs
+C:\Users\student\Desktop\0.34\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.baml
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.g.cs
+C:\Users\matve\Desktop\0.41\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.SuggestedBindingRedirects.cache
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.baml
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.g.cs
+C:\Users\student\Desktop\0.80\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.baml
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\Database1.mdf
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\Database1_log.ldf
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe.config
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\WpfApp1.pdb
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.dll
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.xml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\MainWindow.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\App.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_Content.g.cs
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.cache
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1_MarkupCompile.lref
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\MainWindow.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditAmort.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMc.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditMOL.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditOtdela.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AddEditSpis.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\AmortPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\MainPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\McPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\molPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtdelPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetFirst.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OthetTwo.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Otshet.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\OtshetTri.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Poisk.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Procedur.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpisPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\SpravosPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\YshetPage.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosDva.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosFive.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosOne.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosSix.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\ZaprosTri.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\Pages\Zapros_thetire.baml
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.g.resources
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.Properties.Resources.resources
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.GenerateResource.cache
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.csproj.CopyComplete
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.exe
+C:\Users\matve\Desktop\Рабочий стол\0.85\WpfApp1\WpfApp1\obj\Debug\WpfApp1.pdb

@@ -1,0 +1,23 @@
+﻿<Page x:Class="WpfApp1.Pages.AddEditSpis"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddEditSpis">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Название" Margin="5"/>
+                <ComboBox x:Name="CB" SelectedValue="{Binding Material_Cena}" DisplayMemberPath="Nazvanie" Margin="5"/>
+            <TextBlock Text="Дата списания" Margin="5"/>
+            <DatePicker SelectedDate="{Binding Date_spisan}" Margin="5"/>
+            <TextBlock Text="Номер акта" Margin="5"/>
+            <TextBox Text="{Binding Nomer_akta}" Margin="5"/>
+            <Button x:Name="SaveBtn" Content="Сохранить" Margin="5" Width="150" Height="30" Click="SaveBtn_Click"/>
+            <Button x:Name="BackBtn" Content="Отменить" Margin="5" Width="150" Height="30" Click="BackBtn_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>

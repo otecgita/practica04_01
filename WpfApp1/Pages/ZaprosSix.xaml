@@ -1,0 +1,56 @@
+﻿<Page x:Class="WpfApp1.Pages.ZaprosSix"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ZaprosSix">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="Список списанных материальных ценностей за период" 
+                   FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <!-- Период -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Период с:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <DatePicker x:Name="StartDatePicker" Width="120"/>
+            <TextBlock Text="по:" VerticalAlignment="Center" Margin="10,0,10,0"/>
+            <DatePicker x:Name="EndDatePicker" Width="120"/>
+            <Button Content="Показать" Margin="10,0,0,0" Padding="10,5" Click="ShowButton_Click"/>
+        </StackPanel>
+
+        <!-- Фильтр по МОЛ (опционально) -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="МОЛ:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <ComboBox x:Name="MolComboBox" DisplayMemberPath="FullName" 
+                     SelectedValuePath="ID_MOL" Width="300" IsEnabled="False"/>
+            <CheckBox x:Name="FilterByMolCheckBox" Content="Фильтровать по МОЛ" 
+                     VerticalAlignment="Center" Margin="10,0,0,0"
+                     Checked="FilterByMolCheckBox_Checked" Unchecked="FilterByMolCheckBox_Unchecked"/>
+        </StackPanel>
+
+        <!-- Список списанных материалов -->
+        <DataGrid x:Name="MaterialsDataGrid" Grid.Row="3" AutoGenerateColumns="False"
+                 CanUserAddRows="False" IsReadOnly="True" SelectionMode="Single">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Nazvanie}" Width="*"/>
+                <DataGridTextColumn Header="Номер акта" Binding="{Binding Nomer_akta}" Width="Auto"/>
+                <DataGridTextColumn Header="Дата списания" Binding="{Binding Date_spisan, StringFormat=d}" Width="Auto"/>
+                <DataGridTextColumn Header="Первоначальная стоимость" Binding="{Binding Cena, StringFormat=N2}" Width="Auto"/>
+                <DataGridTextColumn Header="МОЛ" Binding="{Binding MOL}" Width="*"/>
+                <DataGridTextColumn Header="Отдел" Binding="{Binding Otdel}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

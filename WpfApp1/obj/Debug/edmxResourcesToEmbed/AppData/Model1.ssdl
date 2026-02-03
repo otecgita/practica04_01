@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Хранилище Database1Model" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Amortizacia">
+    <Key>
+      <PropertyRef Name="ID_Amort" />
+    </Key>
+    <Property Name="ID_Amort" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ID_MC" Type="int" Nullable="false" />
+    <Property Name="Data_amort" Type="date" Nullable="false" />
+    <Property Name="Proc_stavka" Type="decimal" Precision="5" Scale="2" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Material_Cena">
+    <Key>
+      <PropertyRef Name="ID_MC" />
+    </Key>
+    <Property Name="ID_MC" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ID_MOL" Type="int" Nullable="false" />
+    <Property Name="Nazvanie" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="Cena" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="Data_Vvoda" Type="date" Nullable="false" />
+  </EntityType>
+  <EntityType Name="MOL">
+    <Key>
+      <PropertyRef Name="ID_MOL" />
+    </Key>
+    <Property Name="ID_MOL" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ID_Otdela" Type="int" Nullable="false" />
+    <Property Name="Familia" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Imya" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Otchestvo" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Dolgnost" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Otdel">
+    <Key>
+      <PropertyRef Name="ID_Otdela" />
+    </Key>
+    <Property Name="ID_Otdela" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nazvanie_otdela" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Spisanie">
+    <Key>
+      <PropertyRef Name="ID_Spisanie" />
+    </Key>
+    <Property Name="ID_Spisanie" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ID_MC" Type="int" Nullable="false" />
+    <Property Name="Date_spisan" Type="date" Nullable="false" />
+    <Property Name="Nomer_akta" Type="nvarchar" MaxLength="50" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_Amortizacia_Material_Cena1">
+    <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="1" />
+    <End Role="Amortizacia" Type="Self.Amortizacia" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Material_Cena">
+        <PropertyRef Name="ID_MC" />
+      </Principal>
+      <Dependent Role="Amortizacia">
+        <PropertyRef Name="ID_MC" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Material_Cena_MOL">
+    <End Role="MOL" Type="Self.MOL" Multiplicity="1" />
+    <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="MOL">
+        <PropertyRef Name="ID_MOL" />
+      </Principal>
+      <Dependent Role="Material_Cena">
+        <PropertyRef Name="ID_MOL" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_MOL_Otdel1">
+    <End Role="Otdel" Type="Self.Otdel" Multiplicity="1" />
+    <End Role="MOL" Type="Self.MOL" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Otdel">
+        <PropertyRef Name="ID_Otdela" />
+      </Principal>
+      <Dependent Role="MOL">
+        <PropertyRef Name="ID_Otdela" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Spisanie_Material_Cena">
+    <End Role="Material_Cena" Type="Self.Material_Cena" Multiplicity="1" />
+    <End Role="Spisanie" Type="Self.Spisanie" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Material_Cena">
+        <PropertyRef Name="ID_MC" />
+      </Principal>
+      <Dependent Role="Spisanie">
+        <PropertyRef Name="ID_MC" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="GetMaterialBaluesWithDepreciation" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID_MOL" Type="int" Mode="In" />
+  </Function>
+  <EntityContainer Name="Хранилище Database1ModelContainer">
+    <EntitySet Name="Amortizacia" EntityType="Self.Amortizacia" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Material_Cena" EntityType="Self.Material_Cena" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="MOL" EntityType="Self.MOL" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Otdel" EntityType="Self.Otdel" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Spisanie" EntityType="Self.Spisanie" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Amortizacia_Material_Cena1" Association="Self.FK_Amortizacia_Material_Cena1">
+      <End Role="Material_Cena" EntitySet="Material_Cena" />
+      <End Role="Amortizacia" EntitySet="Amortizacia" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Material_Cena_MOL" Association="Self.FK_Material_Cena_MOL">
+      <End Role="MOL" EntitySet="MOL" />
+      <End Role="Material_Cena" EntitySet="Material_Cena" />
+    </AssociationSet>
+    <AssociationSet Name="FK_MOL_Otdel1" Association="Self.FK_MOL_Otdel1">
+      <End Role="Otdel" EntitySet="Otdel" />
+      <End Role="MOL" EntitySet="MOL" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Spisanie_Material_Cena" Association="Self.FK_Spisanie_Material_Cena">
+      <End Role="Material_Cena" EntitySet="Material_Cena" />
+      <End Role="Spisanie" EntitySet="Spisanie" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

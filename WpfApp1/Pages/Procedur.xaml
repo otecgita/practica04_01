@@ -1,0 +1,41 @@
+﻿<Page x:Class="WpfApp1.Pages.Procedur"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Procedur">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Выбор МОЛ -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="5">
+            <TextBlock Text="Выберите МОЛ:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <ComboBox x:Name="MolComboBox" DisplayMemberPath="FullName" 
+                     SelectedValuePath="ID_MOL" Width="300"/>
+        </StackPanel>
+
+        <!-- Таблица данных -->
+        <DataGrid Grid.Row="1" x:Name="MC" Margin="5" 
+                 AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Nazvanie_Cennosti}" Width="*"/>
+                <DataGridTextColumn Header="Первонач. стоимость" Binding="{Binding Isnachal_Cena, StringFormat=N2}" Width="Auto"/>
+                <DataGridTextColumn Header="Дата ввода" Binding="{Binding Data_Vvoda, StringFormat=d}" Width="Auto"/>
+                <DataGridTextColumn Header="Амортизация (%)" Binding="{Binding Summ_Amort, StringFormat=N2}" Width="Auto"/>
+                <DataGridTextColumn Header="Текущая стоимость" Binding="{Binding Tec_Stoimost, StringFormat=N2}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Кнопка назад -->
+        <Button Grid.Row="2" Content="Назад" Margin="5,5,645,5" 
+                Height="30" Width="150" Click="Button_Click"/>
+    </Grid>
+</Page>

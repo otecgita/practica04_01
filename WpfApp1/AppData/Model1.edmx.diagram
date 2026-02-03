@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="cbcd1382e709484c92a5a4df613706f7" Name="Diagram1">
+        <EntityTypeShape EntityType="Database1Model.Amortizacia" Width="1.5" PointX="7.5" PointY="3.75" />
+        <EntityTypeShape EntityType="Database1Model.Material_Cena" Width="1.5" PointX="5.25" PointY="2.125" />
+        <EntityTypeShape EntityType="Database1Model.MOL" Width="1.5" PointX="3" PointY="2.125" />
+        <EntityTypeShape EntityType="Database1Model.Otdel" Width="1.5" PointX="0.75" PointY="2.625" />
+        <EntityTypeShape EntityType="Database1Model.Spisanie" Width="1.5" PointX="7.5" PointY="1" />
+        <AssociationConnector Association="Database1Model.FK_Amortizacia_Material_Cena1" />
+        <AssociationConnector Association="Database1Model.FK_Material_Cena_MOL" />
+        <AssociationConnector Association="Database1Model.FK_Spisanie_Material_Cena" />
+        <AssociationConnector Association="Database1Model.FK_MOL_Otdel1" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

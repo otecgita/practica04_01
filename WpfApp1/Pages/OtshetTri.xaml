@@ -1,0 +1,39 @@
+﻿<Page x:Class="WpfApp1.Pages.OtshetTri"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="OtshetTri">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="Материальные ценности по отделам" 
+                   FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <!-- Таблица данных -->
+        <DataGrid Grid.Row="1" Name="ReportDataGrid" AutoGenerateColumns="False"
+                 CanUserAddRows="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Отдел" Binding="{Binding Отдел}" Width="*"/>
+                <DataGridTextColumn Header="Ответственный" Binding="{Binding Ответственный}" Width="*"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Наименование}" Width="*"/>
+                <DataGridTextColumn Header="Стоимость" Binding="{Binding Стоимость}" Width="Auto"/>
+                <DataGridTextColumn Header="Дата ввода" Binding="{Binding ДатаВвода}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Назад" Padding="10,5" Click="BackButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Page>
